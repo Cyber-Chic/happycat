@@ -2,7 +2,7 @@
 *Playful STEM & Beginner-Friendly Creative Projects*  
 <sub>*Conceived by Angela N. Moore • Co-Engineered with Google Gemini*</sub>
 
-**[✦ PLAY HAPPY CAT](https://github.io)** │ **[✦ CHESS TRAINER](https://github.io)** │ **[✦ STUDIO PORTAL](https://bio.site)**
+**[✦ PLAY HAPPY CAT](https://cyber-chic.github.io/happycat/)** │ **[✦ CHESS TRAINER](https://cyber-chic.github.io/autopilot-chess/)** │ **[✦ STUDIO PORTAL](https://bio.site/mooresignal)**
 
 ---
 
@@ -21,6 +21,6 @@ Think of Happy Cat as a **playable notepad**. Instead of complicated programming
 ---
 
 ### **✦ Earlier Prototype & Open License**
-* **v1 Clicker Prototype:** Watch the archived **[2026 Happy Cat Demo](https://vimeo.com)** (retired in favor of this simpler, beginner-first edition).
+* **v1 Clicker Prototype:** Watch the archived **[2026 Happy Cat Demo](https://vimeo.com/1153187507?share=copy&fl=sv&fe=ci)** (retired in favor of this simpler, beginner-first edition).
 * **Free to Share & Remix ([CC BY 4.0](https://creativecommons.org)):** Published by **The Moore Signal Archive LLC** (debuted during *CT Tech Week* at the Ely Center for Contemporary Art). Feel free to customize it for your classroom, family game night, or workshop!
 
