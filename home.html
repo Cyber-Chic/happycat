@@ -6,73 +6,80 @@
   <title>Happy Cat Starter Kit // The Moore Signal Archive</title>
   <style>
     body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background-color: #fdf8f5;
-      color: #2d2a32;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #fdf8f0;
+      color: #1f2937;
       margin: 0;
-      padding: 24px 16px;
+      padding: 32px 16px;
       line-height: 1.6;
     }
     .container {
-      max-width: 580px;
+      max-width: 600px;
       margin: 0 auto;
-      background: #ffffff;
-      border: 2px solid #2d2a32;
-      border-radius: 18px;
+      background-color: #ffffff;
+      border: 2px solid #f59e0b;
+      border-radius: 16px;
       padding: 28px 24px;
-      box-shadow: 6px 6px 0px #2d2a32;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
       text-align: center;
     }
-    .cat-art {
-      font-family: monospace;
-      font-size: 1.5rem;
-      background: #fff0f5;
-      display: inline-block;
-      padding: 10px 20px;
+    .cat-banner {
+      background-color: #fef3c7;
       border-radius: 12px;
-      border: 1px dashed #d67ba8;
-      margin-bottom: 12px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+    .cat-art {
+      font-family: "Courier New", monospace;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #b45309;
+      margin: 0 0 6px 0;
     }
     h1 {
-      font-size: 1.7rem;
-      margin: 8px 0;
+      font-size: 1.55rem;
+      margin: 0 0 6px 0;
+      color: #111827;
     }
     .subtitle {
-      color: #5c5766;
-      font-size: 1rem;
-      margin-bottom: 24px;
+      color: #4b5563;
+      font-size: 0.95rem;
+      margin: 0;
     }
     .btn-primary {
       display: block;
-      background-color: #ff7eb9;
-      color: #1f1b24;
+      background-color: #f59e0b;
+      color: #111827;
       text-decoration: none;
-      font-weight: bold;
-      font-size: 1.1rem;
-      padding: 16px 20px;
-      border-radius: 12px;
-      border: 2px solid #2d2a32;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 15px 20px;
+      border-radius: 10px;
+      border: 2px solid #b45309;
       margin-bottom: 12px;
     }
     .btn-primary:hover {
-      background-color: #ff65ac;
+      background-color: #fbbf24;
     }
     .btn-secondary {
       display: inline-block;
-      color: #2d2a32;
+      color: #b45309;
       text-decoration: underline;
+      font-weight: 600;
       font-size: 0.95rem;
       margin-bottom: 24px;
     }
     .steps {
       text-align: left;
-      background: #f6f8fa;
+      background-color: #f9fafb;
+      border: 1px solid #d1d5db;
       padding: 18px 20px;
       border-radius: 12px;
       margin-bottom: 20px;
     }
     .steps h2 {
-      font-size: 1.1rem;
+      font-size: 1.05rem;
+      color: #111827;
       margin-top: 0;
     }
     .steps ol {
@@ -83,23 +90,29 @@
       margin-bottom: 8px;
     }
     .footer {
-      font-size: 0.85rem;
-      color: #6e6878;
-      border-top: 1px solid #eee;
+      font-size: 0.8rem;
+      color: #6b7280;
+      border-top: 1px dashed #d1d5db;
       padding-top: 16px;
     }
     .footer a {
-      color: #2d2a32;
+      color: #b45309;
       font-weight: 600;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
 <body>
 
   <div class="container">
-    <div class="cat-art">ฅ^• ﻌ• ^ฅ</div>
-    <h1>Happy Cat Quiz Starter Kit</h1>
-    <p class="subtitle">No accounts. No complicated setup. Just one tiny file you can customize in Notepad.</p>
+    <div class="cat-banner">
+      <div class="cat-art">ฅ^•ﻌ•^ฅ</div>
+      <h1>Happy Cat Quiz Starter Kit</h1>
+      <p class="subtitle">No accounts. No complicated setup. Just one tiny file you can customize in Notepad.</p>
+    </div>
 
     <!-- One-click download of your main game file -->
     <a href="index.html" download="happy-cat-quiz.html" class="btn-primary">
@@ -114,18 +127,16 @@
     <div class="steps">
       <h2>✨ 3 Easy Steps to Cast Your First Spell:</h2>
       <ol>
-        <li><strong>Click the pink button above</strong> to save <code>happy-cat-quiz.html</code> to your computer.</li>
+        <li><strong>Click the gold button above</strong> to save <code>happy-cat-quiz.html</code> to your computer.</li>
         <li><strong>Right-click the file</strong> and choose <em>Open with → Notepad</em> (or TextEdit on Mac).</li>
         <li><strong>Follow the friendly notes inside</strong> to swap colors and write your own pet trivia—then save and double-click to play!</li>
       </ol>
     </div>
 
     <div class="footer">
-      <p>
-        Part of <strong>The Moore Signal Archive™</strong> • Free to remix (CC BY 4.0)<br>
-        Explore more: <a href="https://github.io">Chess Trainer</a> • 
-        <a href="https://github.io">Studio Portal</a>
-      </p>
+      <strong>The Moore Signal Archive™</strong> &bull; Free to remix (CC BY 4.0)<br>
+      Explore more: <a href="https://github.io">Chess Trainer</a> &bull; 
+      <a href="https://github.io">Studio Portal</a>
     </div>
   </div>
 
