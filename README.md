@@ -22,6 +22,6 @@ Think of Happy Cat as a **playable notepad**. Instead of overwhelming you with c
 
 ### **✦ Archival History & Open License**
 * **v1 Prototype Archive:** Watch the earlier **[2026 Happy Cat Sandbox Demo](https://vimeo.com/1153187507?share=copy&fl=sv&fe=ci)** on Vimeo (retired in favor of this simplified, zero-JavaScript edition).
-* **Free to Share & Remix ([CC BY 4.0](https://creativecommons.org)):** Published by **The Moore Signal Archive LLC**, which debuted during CT Tech Week at the Ely Center for Contemporary Art. Feel free to customize it for your classroom, family game night, or workshop!
+* **Free to Share & Remix ([CC BY-NC 4.0](https://creativecommons.org)):** Published by **The Moore Signal Archive LLC**, which debuted during CT Tech Week at the Ely Center for Contemporary Art. Feel free to customize it for your classroom, family game night, or workshop!
 
 
